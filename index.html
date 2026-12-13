@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173d62"><meta name="description" content="Track Indian internships and scholarships.">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+<title>Opportunity Tracker</title>
+</head>
+<body>
+<header><div class="brand">🎓 OPPORTUNITY TRACKER <span>INDIA</span></div><h1>Find. Apply. Achieve.</h1><p>Internships and scholarships in one place.</p></header>
+<main>
+<section class="stats"><div><b id="total">0</b><small>Sources</small></div><div><b id="savedCount">0</b><small>Saved</small></div><div><b id="appliedCount">0</b><small>Applied</small></div></section>
+<nav><button class="tab active" data-tab="internships">Internships</button><button class="tab" data-tab="scholarships">Scholarships</button><button class="tab" data-tab="saved">Saved</button></nav>
+<section class="controls"><input id="search" placeholder="Search ISRO, aerospace, Kerala..." aria-label="Search"><select id="kind"><option value="all">All sources</option><option>Government</option><option>Private</option><option>Platform</option></select></section>
+<section id="cards" class="cards"></section>
+<section class="reminders"><h2>Reminder settings</h2><p>Choose your preferred deadline reminder. This starter version stores your preference; automatic deadline alerts require a notification service and verified opportunity dates.</p><select id="reminder"><option value="1">1 day before</option><option value="3" selected>3 days before</option><option value="7">7 days before</option></select><button id="notify">Enable browser notifications</button><p id="notice" class="muted"></p></section>
+<section class="note"><b>Important:</b> This app links to official opportunity portals. It does not yet automatically crawl websites or verify live vacancies. Always check eligibility and deadlines on the official page before applying.</section>
+</main>
+<footer>Opportunity Tracker • Student edition</footer>
+<script src="app.js"></script>
+</body></html>
